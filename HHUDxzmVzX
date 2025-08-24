@@ -1,0 +1,16 @@
+```python
+import random
+
+print("Hello, welcome to the random code generator!")
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+random.shuffle(numbers)
+
+for num in numbers:
+    if num % 2 == 0:
+        print(f"{num} is even")
+    else:
+        print(f"{num} is odd")
+
+result = sum(numbers)
+print(f"The sum of all numbers is: {result}")
+```
